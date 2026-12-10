@@ -3,7 +3,9 @@
   "description": "Reproducible SEM morphology classification workflow covering dataset integrity auditing, exact and near-duplicate control, classical machine-learning baselines, CNN training from scratch, ResNet-18 transfer learning, uncertainty calibration, Grad-CAM, controlled artifact perturbation, and selective prediction.",
   "creators": [
     {
-      "name": "Orji, Dennis Obinna"
+      "name": "Orji, Dennis Obinna",
+      "orcid": "0009-0009-1674-0883",
+      "affiliation": "Enugu State University of Science and Technology"
     }
   ],
   "license": {

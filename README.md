@@ -121,7 +121,7 @@ The deep-learning notebooks record **PyTorch 2.11.0+cu128** on an **NVIDIA Tesla
 
 The first archival software release is **v1.0.0**, preserved on Zenodo with DOI **10.5281/zenodo.22720838**:
 
-https://doi.org/10.5281/zenodo.22720838
+Orji, D. O. (2026). *Intelligent Microscopy for Materials: Leakage-Controlled SEM Morphology Classification* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22720838
 
 Associated ChemRxiv preprint: **[10.26434/chemrxiv.15008876/v1](https://doi.org/10.26434/chemrxiv.15008876/v1)**.
 
@@ -129,7 +129,9 @@ For the scientific study, cite the ChemRxiv preprint; for the frozen computation
 
 ## Author
 
-**Dennis Obinna Orji**
+**Dennis Obinna Orji** · [ORCID](https://orcid.org/0009-0009-1674-0883)
+
+Enugu State University of Science and Technology, Enugu, Nigeria.
 
 ## License
 
